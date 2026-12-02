@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: dinebook-api
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLIENT_URL
+        value: https://dinebook-web.onrender.com
+      - key: NODE_ENV
+        value: production
+
+  - type: web
+    name: dinebook-web
+    runtime: static
+    rootDir: client
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://dinebook-api.onrender.com/api
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

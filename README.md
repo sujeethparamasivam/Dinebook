@@ -51,6 +51,15 @@ Open the Vite URL printed (normally `http://localhost:5173`).
 
 Only one admin account can be assigned to each restaurant. Public registration always creates a customer account; restaurant admin roles must be assigned manually.
 
+## Deploy to Render
+1. Push this repository's `main` branch to GitHub.
+2. In Render, choose **New → Blueprint**, connect `sujeethparamasivam/Dinebook`, and deploy the `render.yaml` Blueprint.
+3. When prompted, enter `MONGODB_URI` using your MongoDB Atlas connection string. Render generates `JWT_SECRET` automatically; do not commit either value.
+4. In MongoDB Atlas, allow connections from Render. For Hobby/free services, Render's outbound IPs are not fixed; use an appropriate Atlas IP access rule.
+5. After deployment, check `https://dinebook-api.onrender.com/api/health` and open `https://dinebook-web.onrender.com`.
+
+The Blueprint creates a free Node API service and a static React site. The API's `CLIENT_URL` and the frontend's `VITE_API_URL` are set for these service names. If Render reports either name is unavailable and you rename a service, update the matching URL in `render.yaml` before deploying. Free web services can sleep when idle, so the first API request may take longer.
+
 ## Notes before real deployment
 - Demo restaurants, menu, ratings, locations, opening times and photos are sample data. Verify and replace with actual restaurants before publication.
 - The payment route is a simulation and does not collect money. Integrate and verify a payment provider before collecting real payments.
