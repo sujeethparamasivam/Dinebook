@@ -25,7 +25,7 @@ services:
     staticPublishPath: dist
     envVars:
       - key: VITE_API_URL
-        value: https://dinebook-api.onrender.com/api
+        value: https://dinebook-api-gcef.onrender.com/api
     routes:
       - type: rewrite
         source: /*

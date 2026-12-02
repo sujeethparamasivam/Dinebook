@@ -56,9 +56,9 @@ Only one admin account can be assigned to each restaurant. Public registration a
 2. In Render, choose **New → Blueprint**, connect `sujeethparamasivam/Dinebook`, and deploy the `render.yaml` Blueprint.
 3. When prompted, enter `MONGODB_URI` using your MongoDB Atlas connection string. Render generates `JWT_SECRET` automatically; do not commit either value.
 4. In MongoDB Atlas, allow connections from Render. For Hobby/free services, Render's outbound IPs are not fixed; use an appropriate Atlas IP access rule.
-5. After deployment, check `https://dinebook-api.onrender.com/api/health` and open `https://dinebook-web.onrender.com`.
+5. After deployment, check `https://dinebook-api-gcef.onrender.com/api/health` and open `https://dinebook-web.onrender.com`.
 
-The Blueprint creates a free Node API service and a static React site. The API's `CLIENT_URL` and the frontend's `VITE_API_URL` are set for these service names. If Render reports either name is unavailable and you rename a service, update the matching URL in `render.yaml` before deploying. Free web services can sleep when idle, so the first API request may take longer.
+The Blueprint creates a free Node API service and a static React site. Render assigned the API hostname `dinebook-api-gcef.onrender.com`; its URL is configured in the frontend's `VITE_API_URL`. `CLIENT_URL` is set to the frontend hostname. If Render reports either name is unavailable and you rename a service, update the matching URL in `render.yaml` before deploying. Free web services can sleep when idle, so the first API request may take longer.
 
 ## Notes before real deployment
 - Demo restaurants, menu, ratings, locations, opening times and photos are sample data. Verify and replace with actual restaurants before publication.
