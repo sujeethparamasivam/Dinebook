@@ -1,0 +1,21 @@
+.booking-option {
+  display: grid;
+  gap: 8px;
+  color: #5d6a60;
+  font-size: 13px;
+}
+
+.booking-option select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: white;
+  color: var(--ink);
+}
+
+.booking-option small {
+  margin-left: 25px;
+  color: var(--muted);
+  font-size: 11px;
+}

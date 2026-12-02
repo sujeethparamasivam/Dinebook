@@ -1,0 +1,136 @@
+.cancel-dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: #101c1780;
+}
+
+.cancel-dialog {
+  width: min(100%, 460px);
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 22px 65px #101c1733;
+}
+
+.cancel-dialog-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  background: #fff3e4;
+  color: #a9682d;
+}
+
+.cancel-dialog h2 {
+  margin: 10px 0;
+  font: 600 26px 'Playfair Display', serif;
+}
+
+.cancel-dialog > p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.cancel-payment-warning {
+  margin: 18px 0;
+  padding: 14px;
+  border: 1px solid #e8e9df;
+  border-radius: 8px;
+  background: #f7f8f4;
+  color: #526055;
+  font-size: 13px;
+}
+
+.cancel-payment-warning.non-refundable {
+  border-color: #efcfaa;
+  background: #fff7ec;
+  color: #83551f;
+}
+
+.cancel-payment-warning p {
+  margin: 6px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.cancel-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.cancel-dialog-actions button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.cancel-confirm {
+  border: 1px solid #a74842;
+  border-radius: 6px;
+  padding: 9px 12px;
+  background: #a74842;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.cancel-confirm:hover {
+  background: #903b36;
+}
+
+.booking-action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.cancelled-payment-note {
+  color: #895f30;
+  font-size: 11px;
+  text-align: right;
+}
+
+.cancel-booking-button {
+  border-color: #e4cccc;
+  color: #934845;
+}
+
+.cancel-booking-button:hover {
+  border-color: #c98d88;
+  background: #fff8f8;
+}
+
+.cancel-notice {
+  margin-bottom: 18px;
+  padding: 12px 14px;
+  border: 1px solid #cfe2d1;
+  border-radius: 8px;
+  background: #f0f7f0;
+  color: #356648;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .cancel-dialog {
+    padding: 22px;
+  }
+
+  .cancel-dialog-actions {
+    flex-direction: column-reverse;
+  }
+
+  .cancel-dialog-actions button {
+    width: 100%;
+    min-height: 42px;
+  }
+}

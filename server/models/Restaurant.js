@@ -1,0 +1,1 @@
+import mongoose from 'mongoose';const RestaurantSchema=new mongoose.Schema({name:String,description:String,address:String,cuisine:String,rating:Number,priceForTwo:Number,image:String,openingHours:String,menu:[{name:String,category:String,price:Number,description:String}],tables:[{number:String,seats:Number}]});export default mongoose.model('Restaurant',RestaurantSchema);

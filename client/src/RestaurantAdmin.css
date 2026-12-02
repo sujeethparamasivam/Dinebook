@@ -1,0 +1,120 @@
+.admin-loading {
+  color: var(--muted);
+  text-align: center;
+}
+
+.admin-booking-list {
+  display: grid;
+  gap: 14px;
+}
+
+.admin-booking-count {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.admin-booking-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: center;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: white;
+}
+
+.admin-booking-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.admin-booking-heading h2 {
+  margin: 8px 0 2px;
+  font: 600 21px 'Playfair Display', serif;
+}
+
+.admin-customer-email {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.admin-advance {
+  display: grid;
+  align-content: center;
+  justify-items: end;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.admin-advance strong {
+  font-size: 18px;
+}
+
+.admin-advance span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.admin-booking-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.admin-booking-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.admin-booking-meta svg {
+  width: 14px;
+  height: 14px;
+}
+
+.admin-booking-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.admin-booking-actions button {
+  justify-content: center;
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .admin-booking-card {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-booking-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-booking-heading {
+    flex-direction: column;
+  }
+
+  .admin-advance {
+    justify-items: start;
+  }
+
+  .admin-booking-meta {
+    display: grid;
+  }
+
+  .admin-booking-actions {
+    flex-direction: column;
+  }
+}
